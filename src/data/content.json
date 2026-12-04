@@ -1,0 +1,59 @@
+{
+  "profile": {
+    "recipientName": "Angel",
+    "occasionBadge": "Happy Birthday",
+    "celebrationDate": "December 5, 2026",
+    "headline": "Happy Birthday Likitha..!",
+    "subheadline": "Wishing you a wonderful day filled with smiles, love, and gratitude.",
+    "senderName": "Your closed one",
+    "heroImage": "/images/welcome-hero.jpg",
+    "cakeImage": "/images/editorial-cake.jpg"
+  },
+  "notifications": {
+    "email": "murugaabi2005@gmail.com"
+  },
+  "audioTracks": [
+    {
+      "id": 1,
+      "title": "Anu Leaves Church Score",
+      "url": "/audio/bgm2.mp3"
+    },
+    {
+      "id": 2,
+      "title": "Background Melody",
+      "url": "/audio/bgm1.mpeg"
+    }
+  ],
+  "thankYouMessage": {
+    "title": "Thank You for Being You",
+    "body": "Thank you for your kindness, your warm smile, and all the happy times we share. You make life brighter for everyone around you. We are truly thankful to have you in our lives.",
+    "closing": "Wishing you the happiest year ahead!"
+  },
+  "wishes": [
+    {
+      "id": "wish-1",
+      "from": "Your closed one",
+      "message": "Happy Birthday! Thank you for always caring and bringing joy every single day."
+    },
+    {
+      "id": "wish-2",
+      "from": "Your closed one",
+      "message": "Wishing you good health, peace, and lots of reasons to smile every day."
+    },
+    {
+      "id": "wish-3",
+      "from": "Your closed one",
+      "message": "Thank you for every laugh and every kind word. Have a truly great birthday!"
+    },
+    {
+      "id": "wish-4",
+      "from": "Your closed one",
+      "message": "May this new year bring you success, happiness, and wonderful memories."
+    }
+  ],
+  "finalBlessing": {
+    "title": "Cheers to a Great Year Ahead",
+    "message": "May your birthday be full of joy, good health, and happy moments with the people you love.",
+    "from": "My endless dream"
+  }
+}

@@ -1,0 +1,101 @@
+.wishes-page {
+  padding-bottom: 2rem;
+}
+
+.thankyou-card {
+  max-width: 780px;
+  margin: 0 auto 2.5rem;
+  padding: 2.25rem;
+  background: linear-gradient(135deg, #ffffff 0%, var(--gold-soft) 100%);
+  border-color: var(--border-gold);
+  text-align: center;
+}
+
+.thankyou-card h2 {
+  margin: 0 0 0.85rem;
+  font-size: clamp(1.55rem, 3vw, 2.2rem);
+  color: var(--emerald);
+}
+
+.thankyou-body {
+  margin: 0 auto 1.2rem;
+  max-width: 58ch;
+  font-size: 1.04rem;
+  color: var(--ink-dark);
+}
+
+.thankyou-closing {
+  margin: 0;
+  color: var(--ink-slate);
+  font-size: 0.94rem;
+}
+
+.wishes-bar {
+  text-align: center;
+  margin-bottom: 1.35rem;
+}
+
+.wishes-bar h2 {
+  margin: 0;
+  font-size: clamp(1.45rem, 3vw, 1.85rem);
+}
+
+.wishes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.wish-box {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.wish-box-top {
+  display: flex;
+  align-items: center;
+}
+
+.wish-heart {
+  color: var(--gold);
+  fill: var(--gold);
+}
+
+.wish-text {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--ink-dark);
+  flex: 1;
+}
+
+.wish-from {
+  font-size: 0.92rem;
+  color: var(--emerald);
+}
+
+.next-row {
+  margin-top: 2.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem;
+}
+
+@media (max-width: 720px) {
+  .thankyou-card {
+    padding: 1.5rem 1.2rem;
+    margin-bottom: 2rem;
+  }
+  .wishes-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .wish-box {
+    padding: 1.25rem;
+  }
+  .next-row .btn {
+    flex: 1 1 140px;
+  }
+}

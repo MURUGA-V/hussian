@@ -1,0 +1,124 @@
+.step-top-left {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.step-circle-btn {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--border-subtle);
+  background: #fff;
+  color: var(--ink-slate);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  box-shadow: var(--shadow-card);
+}
+
+.step-circle-btn.is-playing {
+  background: var(--gold-soft);
+  border-color: var(--gold);
+  color: var(--emerald);
+}
+
+.step-track-num {
+  position: absolute;
+  bottom: -4px;
+  right: -4px;
+  background: var(--emerald);
+  color: #fff;
+  font-size: 0.6rem;
+  font-weight: 700;
+  padding: 0.14rem 0.34rem;
+  border-radius: 999px;
+  line-height: 1;
+}
+
+.step-circle-sm {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--border-subtle);
+  background: #fff;
+  color: var(--ink-slate);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.step-song-toast {
+  padding: 0.38rem 0.75rem;
+  border-radius: 10px;
+  background: var(--emerald);
+  color: #fff;
+  font-size: 0.76rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Top Right Progress */
+.step-top-right {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 50;
+}
+
+.step-progress-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  height: 38px;
+  padding: 0 0.85rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+}
+
+.step-sparkle {
+  color: var(--gold);
+}
+
+.step-dots {
+  display: flex;
+  align-items: center;
+  gap: 0.38rem;
+}
+
+.step-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--emerald-soft);
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.step-dot.is-done {
+  background: var(--emerald);
+}
+
+.step-dot.is-current {
+  background: var(--gold);
+  transform: scale(1.25);
+}
+
+.step-count {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--ink-dark);
+}
+
+@media (max-width: 760px) {
+  .step-dots {
+    display: none;
+  }
+}
